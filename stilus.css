@@ -1,0 +1,44 @@
+*{
+    box-sizing: border-box;
+}
+h1{
+    text-align: center;
+    color: blue;
+    text-decoration: underline;
+}
+h2{
+    color: green;
+}
+h3{
+    color: brown;
+}
+article{
+    display: grid; grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 10px;
+}
+img{
+    width: 100%;
+}
+body{
+    background-image: url(kepek/673660_karpat_medence_faliterkep.jpg);
+    background-size: cover;
+}
+p{
+    color: red;
+    font-weight: bold;
+}
+div{
+    border: solid red;
+    background-color: aqua;
+    padding: 10px;
+}
+@media screen and (max-width:700px){
+    article{
+        grid-template-columns: 1fr 1fr;
+    }
+}
+@media screen and (max-width:400px){
+    article{
+        grid-template-columns: 1fr;
+    }
+}
